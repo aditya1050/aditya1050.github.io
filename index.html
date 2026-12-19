@@ -1,379 +1,394 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-  <title>Myfirstpage</title>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
-    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+  <meta name="theme-color" content="#090d17">
+  <meta name="description" content="Aditya Kumar — software engineer focused on backend engineering, distributed systems and data platforms.">
+  <title>Aditya Kumar — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+ :root{--bg:#090d17;--panel:#101725;--panel2:#131d2d;--text:#eef3fb;--muted:#8c9aaf;--line:rgba(172,190,218,.14);--cyan:#7ce7dc;--blue:#83a9ff;--purple:#b69cff;--font:'Manrope',sans-serif;--mono:'DM Mono',monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.7;overflow-x:hidden}a{color:inherit;text-decoration:none}a:hover{color:var(--cyan)}.ambient{position:absolute;z-index:-1;pointer-events:none;filter:blur(90px);opacity:.16;border-radius:50%}.ambient-one{width:420px;height:420px;top:40px;right:-120px;background:#4269e8}.ambient-two{width:350px;height:350px;top:850px;left:-190px;background:#4ecbbb}.site-header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 max(7vw,24px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(9,13,23,.84);backdrop-filter:blur(18px)}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.7px;font-size:19px}.brand-mark{width:30px;height:30px;border:1px solid rgba(124,231,220,.5);border-radius:9px;display:grid;place-items:center;color:var(--cyan);font-family:var(--mono);font-size:15px}.brand-dot{color:var(--cyan)}.nav{display:flex;align-items:center;gap:29px;font-size:12px;color:#a9b5c8;font-weight:700}.nav a{transition:color .2s}.nav-contact{color:var(--text)!important;border:1px solid var(--line);padding:9px 14px;border-radius:7px}.nav-contact span{color:var(--cyan);margin-left:8px}.menu-toggle{display:none}.section-wrap{width:min(1120px,86vw);margin:0 auto}.hero{min-height:690px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;position:relative;padding:75px 0 110px;gap:35px}.eyebrow,.section-kicker,.project-number,.achievement-type,.concept-line>span,.profile-links>span{font:11px var(--mono);letter-spacing:1.5px;color:var(--cyan)}.status-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#73e0bd;box-shadow:0 0 12px #73e0bd;margin-right:9px}.hero h1{font-size:clamp(48px,6.1vw,76px);line-height:1.08;letter-spacing:-4.5px;margin:27px 0 23px;font-weight:800}.gradient-text{background:linear-gradient(100deg,#83e8dc 5%,#8db2ff 58%,#c1a2ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-lede{font-size:16px;max-width:540px;color:#aab7c9;line-height:1.9}.hero-actions{display:flex;gap:12px;margin-top:34px}.button{display:inline-flex;align-items:center;gap:25px;padding:13px 17px;border-radius:7px;font-size:12px;font-weight:800;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px)}.button-primary{background:var(--cyan);color:#08121a}.button-primary:hover{color:#08121a;background:#a0f2e9}.button-quiet{border:1px solid var(--line);color:var(--text)}.button span{font-size:16px}.hero-meta{display:flex;align-items:center;gap:15px;margin-top:55px;color:#65758c;font:10px var(--mono);letter-spacing:1.2px}.hero-meta i{height:3px;width:3px;background:#61728b;border-radius:50%}.hero-visual{height:420px;position:relative;display:grid;place-items:center}.visual-orbit{position:absolute;border:1px solid rgba(126,162,255,.13);border-radius:50%;transform:rotate(-24deg)}.orbit-a{width:480px;height:270px}.orbit-b{width:390px;height:360px;transform:rotate(35deg)}.visual-card{position:relative;width:min(410px,100%);padding:18px;background:linear-gradient(145deg,rgba(25,38,59,.96),rgba(13,21,34,.97));border:1px solid rgba(152,181,229,.22);border-radius:15px;box-shadow:0 30px 100px #0008;transform:rotate(2deg)}.visual-card-top,.visual-card-bottom{display:flex;justify-content:space-between;align-items:center;color:#75869e;font:9px var(--mono);letter-spacing:1px}.live-pill{color:#80e7c8}.code-window{margin:20px 0;background:#080e18;border:1px solid rgba(163,186,223,.12);border-radius:9px;overflow:hidden}.window-dots{height:36px;border-bottom:1px solid rgba(163,186,223,.1);display:flex;align-items:center;gap:5px;padding:0 12px}.window-dots b{width:6px;height:6px;border-radius:50%;background:#53647d}.window-dots span{margin-left:9px;color:#687b97;font:9px var(--mono)}pre{padding:16px 17px 21px;margin:0;font:11px/2 var(--mono);color:#c6d3e5;white-space:pre-wrap}.code-muted{color:#7e91aa}.code-blue{color:#8ab6ff}.code-green{color:#9ce7cb}.code-purple{color:#c3a6ff}.visual-card-bottom{padding:0 3px 2px}.tiny-arrow{font-size:18px;color:var(--cyan)}.floating-chip{position:absolute;background:#172338;border:1px solid rgba(155,181,223,.2);padding:10px 13px;border-radius:8px;font-size:10px;color:#c7d5e9;box-shadow:0 12px 30px #0005}.chip-icon{color:var(--cyan);margin-right:7px;font-size:15px}.chip-top{top:42px;right:-8px}.chip-bottom{bottom:43px;left:-6px}.scroll-cue{position:absolute;bottom:35px;left:0;display:flex;align-items:center;gap:12px;color:#66758b;font:9px var(--mono);letter-spacing:1.4px}.scroll-cue span{height:30px;width:1px;background:linear-gradient(var(--cyan),transparent)}.about-section,.experience-section,.work-section,.skills-section,.achievements-section{padding-top:105px;padding-bottom:65px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:25px}.about-grid h2,.section-heading h2,.skills-section h2{font-size:clamp(34px,4vw,48px);line-height:1.2;letter-spacing:-2.5px;margin:0;font-weight:800}.muted{color:#65748b}.about-copy p{color:#98a7bb;font-size:14px;margin:0 0 18px}.about-copy .large-copy{font-size:17px;line-height:1.9;color:#d4deec}.about-links{display:flex;gap:23px;margin-top:25px;font-size:12px;font-weight:800}.about-links a{color:var(--cyan)}.stats-strip{margin-top:60px;border:1px solid var(--line);border-radius:10px;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(16,23,37,.6)}.stats-strip div{padding:22px 25px;border-right:1px solid var(--line)}.stats-strip div:last-child{border:0}.stats-strip strong{display:block;font-size:17px}.stats-strip span{font-size:10px;color:#8291a7}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:50px}.section-heading>p,.section-intro{max-width:340px;color:#8998ad;font-size:13px;margin:0 0 5px}.timeline{position:relative;margin-left:8px}.timeline:before{content:"";position:absolute;top:8px;bottom:12px;left:5px;width:1px;background:linear-gradient(var(--cyan),rgba(124,231,220,.05))}.timeline-item{position:relative;display:grid;grid-template-columns:175px 1fr;gap:25px;padding:0 0 39px 35px}.timeline-marker{position:absolute;left:0;top:5px;width: 6px;height: 6px;border: 0;border-radius: 50%;background:var(--bg)}.current .timeline-marker{border-color:var(--cyan);box-shadow:0 0 13px #7ce7dc88}.timeline-date{font:10px var(--mono);color:#7889a2;letter-spacing:1px;padding-top:4px}.timeline-content{border-bottom:1px solid var(--line);padding-bottom:25px}.timeline-content h3{font-size:22px;margin:0 0 3px;letter-spacing:-.6px}.company-line{display:flex;align-items:center;gap:12px}.current-label{font:9px var(--mono);color:var(--cyan);border:1px solid #7ce7dc55;padding:3px 7px;border-radius:4px}.role{font-size:12px;color:#b4c2d5;font-weight:700}.timeline-content p{font-size:13px;color:#8998ad;max-width:700px;margin:12px 0}.tag-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.tag-row span{font:9px var(--mono);color:#a4b4ca;background:#182438;border:1px solid rgba(155,181,223,.1);padding:5px 8px;border-radius:4px}.small-note{color:#68788f;font-size:10px;margin:10px 0 0 43px}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.project-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:17px;transition:transform .25s,border-color .25s}.project-card:hover{transform:translateY(-5px);border-color:#6385b6}.project-number{color:#73859f;font-size:9px}.project-art{height:220px;border-radius:8px;margin:14px 0 20px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}.medicine-art{background:radial-gradient(circle at 50% 50%,#235a61,#112c3b 58%,#10202e)}.medicine-cross{position:absolute;left:22%;top:22%;font-size:120px;line-height:1;color:#9cf0df33;font-weight:300}.medicine-label{font:700 19px var(--mono);letter-spacing:2px;color:#d8fff4;z-index:1;text-align:center}.medicine-label small{font-size:8px;color:#8ad6c9;letter-spacing:3px}.art-orbit{position:absolute;width:260px;height:130px;border:1px solid #8be6d944;border-radius:50%;transform:rotate(-35deg)}.weather-art{background:linear-gradient(135deg,#182f56,#283a66 55%,#514e83)}.sun{position:absolute;width:66px;height:66px;border-radius:50%;background:#ffdb9a;top:38px;left:29%;box-shadow:0 0 55px #ffdb9a66}.cloud{position:absolute;width:105px;height:33px;border-radius:40px;background:#dce7f7;box-shadow:20px -17px 0 -4px #dce7f7,52px -9px 0 -9px #dce7f7}.cloud-one{top:80px;left:37%}.cloud-two{top:130px;left:17%;transform:scale(.6);opacity:.55}.weather-temp{position:absolute;right:19%;top:62px;font-size:45px;font-weight:800;color:#fff}.weather-city{position:absolute;bottom:23px;left:25px;font:9px var(--mono);letter-spacing:2px;color:#b5c8e9}.project-info{display:flex;justify-content:space-between;gap:15px}.project-info h3{font-size:17px;margin:0 0 6px}.project-info p{font-size:12px;color:#8c9bb0;max-width:410px;margin:0}.round-link{width:34px;height:34px;flex:none;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--cyan)}.skills-section{padding-top:115px}.section-intro{margin-top:15px;max-width:500px}.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:35px}.skill-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;min-height:200px}.skill-icon{font:10px var(--mono);color:var(--cyan);border:1px solid #7ce7dc44;width:31px;height:31px;display:grid;place-items:center;border-radius:7px}.skill-card h3{font-size:15px;margin:17px 0 12px}.skill-list{display:flex;gap:7px;flex-wrap:wrap}.skill-list span{font-size:10px;color:#9cabc0;background:#192437;padding:5px 8px;border-radius:4px}.concept-line{display:flex;gap:35px;align-items:start;border-top:1px solid var(--line);margin-top:35px;padding-top:20px}.concept-line p{margin:0;color:#9aa9bd;font-size:12px}.achievement-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.achievement-card{background:linear-gradient(145deg,#131f31,#0f1725);border:1px solid var(--line);border-radius:10px;padding:21px}.achievement-type{font-size:8px;color:#8295b2;letter-spacing:1px}.achievement-card strong{display:block;font-size:43px;letter-spacing:-2px;color:var(--cyan);margin:9px 0 0}.achievement-card p{font-size:11px;color:#9ba9bc;line-height:1.6;margin:0}.profile-links{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:30px;border-top:1px solid var(--line);padding-top:22px}.profile-links>span{margin-right:auto;font-size:9px}.profile-links a{font-size:11px;color:#b5c3d5}.contact-section{padding-top:100px;padding-bottom:70px}.contact-panel{background:radial-gradient(ellipse at 85% 20%,#263f66 0%,transparent 42%),linear-gradient(130deg,#121e30,#0d1523);border:1px solid rgba(151,179,221,.19);border-radius:15px;padding:55px 60px}.contact-panel h2{font-size:clamp(40px,5vw,60px);letter-spacing:-3px;line-height:1.12;margin:20px 0}.contact-panel>p{color:#9aabc1;font-size:14px;margin-bottom:27px}.contact-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:55px;padding-top:20px;color:#8fa0b6;font-size:11px}.contact-bottom div{display:flex;gap:20px}.footer{width:min(1120px,86vw);margin:0 auto;padding:25px 0 32px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;color:#718198;font-size:10px}.footer .brand{font-size:15px}.footer .brand-mark{width:25px;height:25px}.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.nav{gap:16px}.nav a{font-size:10px}.hero{grid-template-columns:1fr 1fr}.hero h1{font-size:55px}.visual-card{width:340px}.orbit-a{width:380px}.orbit-b{width:330px}.skills-grid{grid-template-columns:repeat(2,1fr)}.achievement-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.site-header{height:68px;padding:0 6vw}.menu-toggle{display:flex;flex-direction:column;gap:5px;background:none;border:0;padding:10px}.menu-toggle span{width:22px;height:1px;background:#dce6f4}.nav{display:none;position:absolute;top:67px;left:0;right:0;padding:20px 7vw 25px;background:#0c1320;border-bottom:1px solid var(--line);align-items:stretch;flex-direction:column;gap:18px}.nav.open{display:flex}.nav a{font-size:13px}.section-wrap{width:88vw}.hero{display:block;padding:85px 0 100px;min-height:0}.hero h1{font-size:clamp(43px,12vw,62px);letter-spacing:-3px}.hero-lede{font-size:14px}.hero-visual{height:350px;margin-top:30px}.visual-card{width:min(360px,90%)}.orbit-a{width:330px;height:220px}.orbit-b{width:300px;height:300px}.chip-top{right:-3px;top:20px}.chip-bottom{left:-3px;bottom:20px}.scroll-cue{bottom:15px}.about-section,.experience-section,.work-section,.skills-section,.achievements-section{padding-top:75px;padding-bottom:40px}.about-grid{grid-template-columns:1fr;gap:22px}.about-grid h2,.section-heading h2,.skills-section h2{font-size:37px}.stats-strip{grid-template-columns:1fr 1fr;margin-top:35px}.stats-strip div{border-bottom:1px solid var(--line);padding:16px}.stats-strip div:nth-child(2){border-right:0}.stats-strip div:nth-child(3),.stats-strip div:nth-child(4){border-bottom:0}.section-heading{display:block;margin-bottom:35px}.section-heading>p{margin-top:15px}.timeline-item{grid-template-columns:1fr;gap:7px;padding-bottom:28px}.timeline-date{font-size:9px}.timeline-content h3{font-size:20px}.small-note{margin-left:35px}.project-grid{grid-template-columns:1fr}.project-art{height:190px}.skills-grid{grid-template-columns:1fr 1fr;gap:9px}.skill-card{padding:14px;min-height:190px}.skill-card h3{font-size:13px}.concept-line{display:block}.concept-line p{margin-top:10px}.achievement-grid{grid-template-columns:1fr 1fr;gap:9px}.achievement-card{padding:15px}.achievement-card strong{font-size:36px}.profile-links{gap:13px}.profile-links>span{width:100%}.contact-section{padding-top:65px}.contact-panel{padding:32px 23px}.contact-panel h2{font-size:42px}.contact-bottom{display:block;margin-top:35px}.contact-bottom div{margin-top:13px}.footer{width:88vw;gap:12px;flex-wrap:wrap}.footer>span:nth-child(2){display:none}}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.contact-actions .button{min-height:44px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-actions .button{min-height:44px}
+@media(max-width:680px){.hero-actions{align-items:stretch;flex-direction:column;max-width:270px}.hero-actions .button{justify-content:center}.contact-actions{flex-direction:column;align-items:stretch;max-width:290px}.contact-actions .button{justify-content:center}.contact-bottom{display:flex;flex-direction:column;gap:10px;overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
-  <link rel="stylesheet" type="text/css" href="learn1.css">
-  <meta charset="utf-8">">
-</head>
-
-<body id="my1" data-spy="scroll" data-target=".navbar" data-offset="50">
-
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-    <a class="navbar-brand" href="#top">Aditya Kumar</a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link" href="#about">About Me <span class="sr-only">(current)</span></a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#experience">Experience</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#projects">Projects</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#skills">Skills</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#achievements">Achievements</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#codeprofiles">Coding Profiles</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#certifications">Certifications</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#contact">Contact Me</a>
-        </li>
-      </ul>
-    </div>
-  </nav>
-  <div class="container" id="top"><br><br><br><br>
-    <div class="row margin">
-      <div class="col-md-6">
-        <div class="animated bounce" id="calmboy">
-          <center>
-            <img class="trans" src="boy.png" style="padding-top: 00px; height: 350px; width: 85%;">
-          </center>
-        </div>
-      </div>
-      <div class="col-md-6">
-        <div class="box-margin">
-          <br>
-          <h1 align="center"><span id="typed"></span></h1>
-          <br>
-          <br>
-          <br>
-
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="typed-strings">
-    <p>
-      Hello Folks!!<br><br>Good to see you..<br><br>I am Aditya Kumar..
-    </p>
-  </div>
+  
+.education-section{padding-top:75px;padding-bottom:65px}
+.education-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.education-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;min-height:190px}
+.education-level{font:9px var(--mono);letter-spacing:1.3px;color:var(--cyan)}
+.education-card h3{font-size:16px;line-height:1.45;margin:17px 0 7px}
+.education-card p{font-size:12px;color:#91a0b5;margin:0}
+.education-meta{display:flex;justify-content:space-between;gap:12px;align-items:center;border-top:1px solid var(--line);margin-top:22px;padding-top:13px;font:10px var(--mono);color:#8494aa}
+.education-meta strong{font-size:12px;color:var(--cyan)}
+.skills-grid-focused{grid-template-columns:repeat(3,1fr);max-width:780px}
+.certifications{margin-top:30px}
+.certification-list{margin:0;padding-left:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;color:#aab8cb;font-size:12px}
+.certification-list li{padding-left:3px}
+.publication-section{padding-top:50px;padding-bottom:75px}
+.publication-card{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:32px 36px;background:linear-gradient(125deg,#142337,#101827);border:1px solid var(--line);border-radius:12px}
+.publication-card h2{font-size:clamp(25px,3vw,36px);line-height:1.25;letter-spacing:-1.5px;margin:13px 0}
+.publication-card p{color:#9aa9bd;font-size:12px;margin:0}
+.publication-card p strong{color:#d9e5f4}
+@media(max-width:680px){.education-grid{grid-template-columns:1fr}.education-card{min-height:0}.skills-grid-focused{grid-template-columns:1fr 1fr}.certification-list{grid-template-columns:1fr}.publication-card{display:block;padding:25px}.publication-card .button{margin-top:22px}}
 
 
-  <script src="typed.js"></script>
-  <script src="js.js">
+.case-study-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.case-study-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:19px;transition:transform .25s,border-color .25s}
+.case-study-card:hover{transform:translateY(-4px);border-color:#6385b6}
+.case-topline{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.case-index,.case-company{font:9px var(--mono);letter-spacing:1px;color:#8295b2}
+.case-company{color:var(--cyan);text-align:right}
+.case-visual{height:155px;margin:17px 0 19px;border-radius:8px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#14243a}
+.architecture-caption{position:absolute;bottom:13px;left:15px;font:8px var(--mono);letter-spacing:1.5px;color:#8195b1}
+.case-visual-cloud{background:radial-gradient(circle at 50% 35%,#284d68,#13273b 70%)}
+.architecture-node{border:1px solid #8ce9dc88;background:#153b49;color:#c7fff3;padding:11px 17px;border-radius:6px;font:10px var(--mono);letter-spacing:1px;z-index:1}
+.architecture-line{position:absolute;height:34px;width:1px;background:#7ce7dc88;top:62px}
+.architecture-nodes{position:absolute;top:105px;display:flex;gap:12px}
+.architecture-nodes span{font:8px var(--mono);color:#b6c8db;border:1px solid #8ca9c555;padding:5px 8px;border-radius:4px;background:#132b3b}
+.case-visual-notify{background:radial-gradient(circle at 50% 50%,#29476c,#15243b 72%)}
+.notify-source{font:9px var(--mono);color:#d9e8ff;border:1px solid #91b4e477;padding:11px 13px;border-radius:6px;background:#203a5a}
+.notify-flow{display:flex;gap:6px;margin:0 15px}
+.notify-flow i{width:20px;height:2px;background:#83a9ff;display:block}
+.notify-targets{display:flex;flex-direction:column;gap:8px}
+.notify-targets span{font:8px var(--mono);color:#bcebe5;border:1px solid #7ce7dc66;padding:5px 8px;border-radius:4px}
+.case-visual-migration{background:radial-gradient(circle at 50% 45%,#34476a,#18243b 75%)}
+.cloud-block{padding:15px 17px;border-radius:8px;background:#263d5c;border:1px solid #8ba9d566;color:#d9e8ff;font:12px var(--mono);letter-spacing:1px}
+.cloud-dest{background:#174b50;border-color:#7ce7dc77;color:#cafff4}
+.migration-arrow{font-size:25px;color:var(--cyan);margin:0 22px}
+.case-visual-data{background:radial-gradient(circle at 50% 50%,#244c53,#142b38 75%)}
+.data-stack{display:flex;flex-direction:column;gap:5px;transform:skewY(-8deg)}
+.data-stack i{display:block;width:72px;height:15px;border:1px solid #7ce7dc88;border-radius:50%;background:#1b4b55}
+.data-check{font-size:23px;color:#a5f0d8;margin-left:25px}
+.case-study-card h3{font-size:17px;margin:0 0 7px;letter-spacing:-.4px}
+.case-study-card>p{font-size:12px;color:#91a0b5;line-height:1.75;min-height:64px;margin:0}
+.case-impact{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px 0;margin-top:14px}
+.case-impact>strong,.split-impact strong{font-size:29px;line-height:1;color:var(--cyan);letter-spacing:-1px}
+.case-impact>span,.split-impact span{font-size:10px;color:#9eafc4;line-height:1.5;max-width:190px}
+.split-impact{justify-content:flex-start;gap:28px}
+.split-impact>div{display:flex;flex-direction:column;gap:5px}
+.case-study-note{font-size:10px;color:#718198;margin:20px 0 0}
+@media(max-width:680px){.case-study-grid{grid-template-columns:1fr}.case-study-card>p{min-height:0}.case-topline{align-items:flex-start}.case-index,.case-company{font-size:8px}}
+
+
+/* Experience timeline refinement */
+.experience-section .section-heading{margin-bottom:42px}
+.experience-section .timeline{margin:0 0 0 8px;padding-top:3px}
+.experience-section .timeline:before{left:5px;top:12px;bottom:30px;background:linear-gradient(180deg,var(--cyan) 0%,rgba(124,231,220,.22) 48%,rgba(124,231,220,.04) 100%)}
+.experience-section .timeline-item{grid-template-columns:158px minmax(0,1fr);gap:24px;padding:0 0 22px 35px}
+.experience-section .timeline-marker{left:0;top:27px;width:12px;height:12px;z-index:2}
+.experience-section .timeline-date{padding-top:25px;font-size:10px;line-height:1.6;letter-spacing:.8px;color:#91a3bc}
+.experience-section .timeline-content{position:relative;padding:22px 24px 21px;background:linear-gradient(135deg,rgba(20,31,49,.94),rgba(14,22,36,.92));border:1px solid rgba(172,190,218,.13);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.12);transition:border-color .22s,transform .22s,background .22s}
+.experience-section .timeline-content:hover{border-color:rgba(124,231,220,.34);transform:translateY(-2px)}
+.experience-section .current .timeline-content{border-color:rgba(124,231,220,.34);background:linear-gradient(135deg,rgba(23,44,57,.96),rgba(15,25,39,.96))}
+.experience-section .company-line{gap:12px;margin-bottom:4px}
+.experience-section .company-mark{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:9px;font:700 16px var(--font);border:1px solid rgba(255,255,255,.12);background:#1b2b43;color:#eaf2ff;box-shadow:inset 0 1px rgba(255,255,255,.06)}
+.experience-section .oracle-mark{background:#38232b;color:#ffb0b8;border-color:#a94b5b55}
+.experience-section .groupon-mark{background:#3a2529;color:#ffb4b4;border-color:#d34b5b55}
+.experience-section .inmobi-mark{background:#203a36;color:#a9f0d8;border-color:#5fc8a455}
+.experience-section .walmart-mark{background:#26354a;color:#a9caff;border-color:#6a9ee855}
+.experience-section .ncr-mark{background:#2c3047;color:#c4c7ff;border-color:#9298df55}
+.experience-section .timeline-content h3{font-size:20px;letter-spacing:-.45px;margin:0}
+.experience-section .role{font-size:11px;color:#9fb0c6;font-weight:600;margin-top:2px}
+.experience-section .experience-bullets{margin:16px 0 0;padding-left:18px;display:grid;gap:9px;color:#b6c3d5;font-size:12px;line-height:1.75}
+.experience-section .experience-bullets li{padding-left:3px}
+.experience-section .experience-bullets li::marker{color:var(--cyan)}
+.experience-section .tag-row{margin-top:17px;gap:6px}
+.experience-section .tag-row span{font-size:8px;padding:5px 8px;border-radius:5px}
+@media(max-width:900px){
+ .experience-section .timeline-item{grid-template-columns:125px minmax(0,1fr);gap:17px}
+ .experience-section .timeline-content{padding:20px}
+}
+@media(max-width:680px){
+ .experience-section .section-heading{margin-bottom:28px}
+ .experience-section .timeline{margin-left:4px}
+ .experience-section .timeline:before{left:5px;top:12px;bottom:25px}
+ .experience-section .timeline-item{display:block;padding:0 0 18px 28px}
+ .experience-section .timeline-marker{top:25px}
+ .experience-section .timeline-date{display:inline-block;padding:0;margin:0 0 9px;font-size:9px;letter-spacing:.7px}
+ .experience-section .timeline-content{padding:17px 15px 17px;border-radius:10px}
+ .experience-section .timeline-content h3{font-size:18px}
+ .experience-section .company-mark{width:30px;height:30px;flex-basis:30px;font-size:14px}
+ .experience-section .experience-bullets{font-size:11px;gap:8px;margin-top:13px}
+ .experience-section .tag-row{margin-top:14px}
+}
+@media(prefers-reduced-motion:reduce){
+ .experience-section .timeline-content{transition:none}
+ .experience-section .timeline-content:hover{transform:none}
+}
+
+
+/* Premium editorial experience timeline — numbered milestones */
+.experience-section .timeline{margin-left:0;padding-top:4px}
+.experience-section .timeline:before{left:19px;top:25px;bottom:42px;width:1px;background:linear-gradient(180deg,rgba(124,231,220,.75),rgba(124,231,220,.12))}
+.experience-section .timeline-item{grid-template-columns:145px minmax(0,1fr);gap:28px;padding:0 0 25px 57px}
+.experience-section .timeline-marker{left:0;top:22px;width:40px;height:40px;border:1px solid rgba(124,231,220,.32);border-radius:50%;background:#101a29;box-shadow:0 0 0 5px rgba(9,13,23,.92);display:grid;place-items:center}
+.experience-section .timeline-marker span{display:none}
+.experience-section .current .timeline-marker{background:#17313a;border-color:rgba(124,231,220,.8);box-shadow:0 0 0 5px rgba(9,13,23,.92),0 0 22px rgba(124,231,220,.12)}
+.experience-section .timeline-date{padding-top:34px;font:9px var(--mono);letter-spacing:1px;line-height:1.7;color:#91a3bc}
+.experience-section .timeline-content{padding:23px 25px 22px;border-radius:11px;background:linear-gradient(135deg,rgba(19,29,45,.82),rgba(13,21,34,.76));border:1px solid rgba(172,190,218,.12);box-shadow:0 12px 32px rgba(0,0,0,.10);transition:border-color .22s,transform .22s,box-shadow .22s}
+.experience-section .timeline-content:hover{border-color:rgba(124,231,220,.3);transform:translateY(-2px);box-shadow:0 15px 36px rgba(0,0,0,.16)}
+.experience-section .current .timeline-content{border-color:rgba(124,231,220,.3);background:linear-gradient(135deg,rgba(22,42,53,.92),rgba(14,24,38,.88))}
+.experience-section .company-line{gap:12px;margin-bottom:5px}
+.experience-section .timeline-content h3{font-size:21px;letter-spacing:-.55px;margin:0}
+.experience-section .role{font-size:11px;color:#a8b8cc;font-weight:600;letter-spacing:.1px;margin-top:2px}
+.experience-section .experience-bullets{margin:16px 0 0;padding-left:18px;display:grid;gap:9px;color:#b6c3d5;font-size:12px;line-height:1.75}
+.experience-section .experience-bullets li{padding-left:3px}
+.experience-section .experience-bullets li::marker{color:var(--cyan)}
+.experience-section .tag-row{margin-top:17px;gap:6px}
+.experience-section .tag-row span{font-size:8px;padding:5px 8px;border-radius:5px}
+@media(max-width:900px){
+ .experience-section .timeline-item{grid-template-columns:115px minmax(0,1fr);gap:19px;padding-left:53px}
+ .experience-section .timeline-content{padding:20px}
+}
+@media(max-width:680px){
+ .experience-section .timeline{margin-left:0}
+ .experience-section .timeline:before{left:15px;top:20px;bottom:30px}
+ .experience-section .timeline-item{display:block;padding:0 0 20px 45px}
+ .experience-section .timeline-marker{left:-1px;top:26px;width:33px;height:33px}
+ .experience-section .timeline-marker span{display:none}
+ .experience-section .timeline-date{display:block;padding:0;margin:0 0 9px;font-size:9px;letter-spacing:.7px}
+ .experience-section .timeline-content{padding:17px 15px 17px;border-radius:10px}
+ .experience-section .timeline-content h3{font-size:18px}
+ .experience-section .experience-bullets{font-size:11px;gap:8px;margin-top:13px}
+ .experience-section .tag-row{margin-top:14px}
+}
+@media(prefers-reduced-motion:reduce){
+ .experience-section .timeline-content{transition:none}
+ .experience-section .timeline-content:hover{transform:none}
+}
+
+</style>
+  <script defer>
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
+if (toggle && nav) {
+  const closeMenu = () => {
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  };
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeMenu();
+  });
+  document.addEventListener('click', event => {
+    if (!nav.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+  });
+}
+const year = document.querySelector('#year');
+if (year) year.textContent = new Date().getFullYear();
+const revealItems = document.querySelectorAll('.section-wrap > *, .timeline-item, .project-card, .skill-card, .achievement-card');
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealItems.forEach(el => {
+    el.classList.add('reveal');
+    observer.observe(el);
+  });
+} else {
+  revealItems.forEach(el => el.classList.add('visible'));
+}
+
   </script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Aditya Kumar home"><span class="brand-mark">A</span><span>aditya<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a>
+      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
 
-
-  <div id="about" class="container"><br><br><br><br><br>
-   <div class="row">
-        <div class="col-md-4 pad2">
-        <img class="trans" style="padding-top: 20px; padding-left: 15px; border-radius: 100%" align="center"
-          src="addy.png" height="330px" width="330px">
-      </div>
-      <div class="col-md-1">
-      </div>
-      <div class="col-md-7">
-        <div class="box-margin">
-          <h1>About Me</h1>
-          <br />
-          <p class="text-justify">I am a Software Engineer working at NCR Corporation, Hyderabad, India. I have pursued
-            my B.Tech. in Computer Science and Engineering from ABES Engineering College, Ghaziabad from year 2016 to
-            2020. I am deeply interested in Algorithms and Data Structures. Passions of mine include playing chess,
-            listening music, and following cricket.
-          </p>
-          <br><br><br>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="experience" class="container"><br><br><br><br>
-    <div class="row">
-      <div class="col-md-7">
-        <div class="box-margin">
-          <h1>Professional Experience</h1>
-          <br />
-          <p class="text-justify">NCR CORPORATION
-            <br> SOFTWARE ENGINEER 1<br>
-            Oct 2020 - Present | Hyderabad,India<br><br>
-            • Working in the ATMfutura team to develop and maintain the ATM application
-            specifically designed for the people of Switzerland. ATMfutura is a
-            unique and innovative project in Europe designed to provide Swiss
-            banks with the same user interface and user guidance on all their
-            ATMs, substantially simplifying their operation.<br><br>
-            Tools & Technology used: Core Java, HTML, CSS, Jenkins, SVN, Jira
-            <br><br>
-            NCR CORPORATION
-            <br> SOFTWARE ENGINEER INTERN<br>
-            Jan 2020 - Sept 2020 | Hyderabad,India<br><br>
-            • Worked on XFS simulator and other internal tools and handled the flow of transactions at the backend of an
-            ATM.
-
-            Used existing tools and techniques to automate and execute transactional test cases, adhering to our
-            in-house framework.<br><br>
-            Tools & Technology used: C++, Robot Framework, SVN , Jira
-          </p>
-          <br><br>
-        </div>
-      </div>
-      <div class="col-md-1"></div>
-      <div class="col-md-4 meditate pad3">
-        <br><br><br><br><br><br>
-        <img style="background color:rgb(0,0,0); padding-right: 20px;" class="trans" align="center" src="exp.jpg"
-          height="250px" width="270px">
-      </div>
-    </div>
-  </div>
-
-  <div id="projects" class="container"><br><br><br><br>
-    <div class="row">
-      <div class="col-md-4 pad2">
-        <br>
-
-        <img class="trans" style="padding-top: 20px;" align="center" src="project.jpg" height="330px" width="330px">
-      </div>
-
-      <div class="col-md-1"></div>
-      <div class="col-md-7">
-        <div class="box-margin">
-          <h1>Personal Projects</h1>
-          <p>
-          <ul class="text-justify">
-            <li>
-
-              Project Name : AAROGYA MEDICINE DONATION<br>
-              Developed a webapp where donors can come and donate their unused medicines while ngo’s can accept these
-              medicines and
-              provide it to needy people.<br>
-              Technology Used: HTML, CSS, Bootstrap, Django, Sqlite<br>
-              <a
-                href="https://github.com/aditya1050/MedicineDonation">Github Link </a>
-            </li>
-            <br>
-            <li>
-              Project Name : WEATHER FORECASTER<br>
-              Developed a webapp wich uses Open Weather Map API and
-              helps user to gather information about weather forecast of a
-              city. Users can add and remove their favorite cities in database.<br>
-              Technology Used: HTML, CSS, Bootstrap, Django, Sqlite<br>
-              <a
-                href="https://github.com/aditya1050/WeatherForecasting">Github Link</a>
-            </li>
-          </ul>
-          </p>
-          <br>
-          <br>
-        </div>
-      </div>
-    </div>
-
-    <div id="skills" class="container"><br><br><br><br><br>
-      <div class="row">
-        <div class="col-md-7">
-          <div class="box-margin">
-            <h1>My Skills</h1>
-            <ul class="text-justify1">
-              <li>Programming Languages: C , Java , Python</li>
-              <li>Web Technologies: HTML , CSS , Bootstrap</li>
-              <li>Databases: MySQL</li>
-              <li>Frameworks: Django</li>
-              <li>Version Controls: SVN , Git</li>
-            </ul>
-            <br>
-            <br>
-          </div>
-        </div>
-        <div class="col-md-1"></div>
-        <div class="col-md-4 meditate pad3">
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        
+        <h1>Building reliable<br><span class="gradient-text">systems at scale.</span></h1>
+        <p class="hero-lede">I'm Aditya Kumar, a Senior Member of Technical Staff at Oracle Cloud Infrastructure. I build backend services, deployment orchestration and distributed data systems, with a focus on reliability, security and performance.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#experience">Explore my work <span>↘</span></a>
           
-          <img style="background color:rgb(0,0,0); padding-right: 20px;" class="trans" align="center" src="skills.jpg"
-            height="250px" width="350px">
+          <a class="button button-quiet" href="mailto:adityakumar50505@gmail.com">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>JAVA</span><i></i><span>PYTHON</span><i></i><span>SPRING BOOT</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="visual-card">
+          <div class="visual-card-top"><span>ENGINEERING / 01</span><span class="live-pill">● BUILDING</span></div>
+          <div class="code-window">
+            <div class="window-dots"><b></b><b></b><b></b><span>systems.java</span></div>
+            <pre><span class="code-muted">public class</span> <span class="code-blue">Engineer</span> {
+  <span class="code-muted">private final</span> <span class="code-blue">Focus</span> focus =
+    <span class="code-green">"Distributed systems"</span>;
+
+  <span class="code-purple">void</span> build() {
+    <span class="code-blue">design</span>(reliability);
+    <span class="code-blue">scale</span>(withPurpose);
+    <span class="code-blue">learn</span>(everyDay);
+  }
+}</pre>
+          </div>
+          <div class="visual-card-bottom"><span>Curiosity → Clarity → Execution</span><span class="tiny-arrow">↗</span></div>
+        </div>
+        <div class="floating-chip chip-top"><span class="chip-icon">⌘</span> Backend engineering</div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon">◎</span> Distributed systems</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-kicker">01 / ABOUT</div>
+      <div class="about-grid">
+        <div><h2>Engineer by craft.<br><span class="muted">Curious by default.</span></h2></div>
+        <div class="about-copy">
+          <p class="large-copy">I work across backend services and data platforms, with a focus on solving engineering problems that require thoughtful design, strong fundamentals and dependable execution.</p>
+          <p>My journey spans Oracle, Groupon, InMobi, Walmart Global Tech and NCR Corporation. Across these teams, I've worked on cloud infrastructure, high-volume notification platforms, data warehouses and financial transaction pipelines.</p>
+          <div class="about-links"><a href="https://github.com/aditya1050" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/aditya-kumar-960377153" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
         </div>
       </div>
-    </div>
-
-    <div id="achievements" class="container"><br><br><br><br>
-      <div class="row">
-        <div class="col-md-4 pad2">
-          <br>
-
-          <img class="trans" style="padding-top: 20px;" align="center" src="prize.png" height="330px" width="330px">
-        </div>
-
-        <div class="col-md-1"></div>
-        <div class="col-md-7">
-          <div class="box-margin">
-            <h1>Achievements</h1>
-            <ul class="text-justify1">
-              <li>
-                Global Rank 81/15521 in CodeChef’s Feb. Long Challenge 2019.
-              </li>
-              <li>
-                Global Rank 43/1513 in HackerRank’s Hack The Interview-Global.
-              </li>
-              <li>
-                Global Rank 135/20000+ in Hackerearth’s May Circuits 2020.
-              </li>
-              <li>
-                Bronze Medal in HackerRank’s Week Of Code-36.
-              </li>
-              <li>
-                Qualified for Round 1B in CodecChef’s Snackdown 2019.
-              </li>
-              <li>
-                Rated 4 star(1920) at CodeChef.
-              </li>
-              <li>
-                Rated 6 star at HackerRank Problem Solving.
-              </li>
-              <li>
-                Ranked 10 in Crack the Enigma National Level Coding Hackathon.
-              </li>
-              <li>
-                Qualified for Grand Finale of Virtusa Neural Hack 2019
-              </li>
-            </ul>
-
-            <br>
-            <br>
-          </div>
-        </div>
+      <div class="stats-strip">
+        <div><strong>Backend</strong><span>Engineering focus</span></div>
+        <div><strong>Data</strong><span>Distributed pipelines</span></div>
+        <div><strong>Cloud</strong><span>Infrastructure mindset</span></div>
+        <div><strong>Always</strong><span>Learning and improving</span></div>
       </div>
+    </section>
 
-      <div id="codeprofiles" class="container"><br><br><br><br><br>
-        <div class="row">
-          <div class="col-md-7">
-            <div class="box-margin">
-              <h1>Coding Profiles</h1>
-              <ul class="text-justify1">
-                <li><a href="https://www.codechef.com/users/aditya1050">CodeChef </a></li>
-                <li><a href="https://www.hackerrank.com/adityakumar50505?hr_r=1">HackerRank</a></li>
-                <li><a href="https://www.hackerearth.com/@adityakumar50505">Hackerearth </a></li>
-                <li><a href="https://auth.geeksforgeeks.org/user/aditya1050/practice/">GeeksForGeeks </a></li>
-                <li><a href="https://leetcode.com/aditya1050/">Leetcode </a></li>
-              </ul>
-              <br><br>
-            </div>
+    <section class="section-wrap experience-section" id="experience">
+      <div class="section-heading"><div><div class="section-kicker">02 / EXPERIENCE</div><h2>Where I've <span class="muted">grown.</span></h2></div><p>A career shaped by different products, teams and engineering challenges.</p></div>
+      <div class="timeline">
+        <article class="timeline-item current">
+          <div class="timeline-marker" aria-hidden="true"></div><div class="timeline-date">OCT 2025 — PRESENT</div>
+          <div class="timeline-content"><div class="company-line"><h3>Oracle</h3><span class="current-label">CURRENT</span></div><div class="role">Senior Member of Technical Staff · Bangalore, India</div>
+            <ul class="experience-bullets">
+              <li>Contributed to deployment orchestration capabilities for cloud infrastructure builds, with a focus on improving reliability and operational consistency.</li>
+              <li>Worked on cloud email service workflows, focusing on access boundaries and safer resource management.</li>
+            </ul><div class="tag-row"><span>Java</span><span>Spring Boot</span><span>Redis</span><span>Grafana</span><span>REST APIs</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>OCI</span></div>
           </div>
-          <div class="col-md-1"></div>
-          <div class="col-md-4 meditate pad3">
-            
-            <img style="background color:rgb(0,0,0); padding-right: 20px;" class="trans" align="center" src="coding.jpg"
-              height="260px" width="260px">
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div><div class="timeline-date">MAR 2024 — OCT 2025</div>
+          <div class="timeline-content"><div class="company-line"><h3>Groupon</h3></div><div class="role">SDE II · Bangalore, India</div>
+            <ul class="experience-bullets">
+              <li>Engineered distributed notification systems for large-scale commercial, transactional and triggered communications, with a focus on dependable delivery.</li>
+              <li>Built microservices-based OTP authentication to streamline the guest-user onboarding experience.</li>
+              <li>Led cloud migration and optimisation work for multiple microservices, improving infrastructure efficiency and service responsiveness.</li>
+              <li>Developed email templates for commercial, transactional and triggered communications.</li>
+            </ul><div class="tag-row"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>GCP</span><span>PostgreSQL</span><span>Grafana</span><span>CI/CD</span></div>
           </div>
-        </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div><div class="timeline-date">JUL 2023 — FEB 2024</div>
+          <div class="timeline-content"><div class="company-line"><h3>InMobi</h3></div><div class="role">SDE II · Bangalore, India</div>
+            <ul class="experience-bullets">
+              <li>Built a Central Data Repository platform serving as an organization-wide data warehouse for faster analytics and data consumption.</li>
+              <li>Created automated data-health monitoring and alerting pipelines, reducing downtime incidents by <strong>30%</strong>.</li>
+            </ul><div class="tag-row"><span>Python</span><span>Java</span><span>Spark</span><span>Spring Boot</span><span>Azure</span><span>Databricks</span><span>Grafana</span></div>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div><div class="timeline-date">JUL 2021 — JUL 2023</div>
+          <div class="timeline-content"><div class="company-line"><h3>Walmart Global Tech India</h3></div><div class="role">Software Engineer II · Chennai, India</div>
+            <ul class="experience-bullets">
+              <li>Built an acknowledgement framework to support complete and traceable ingestion across high-volume financial transaction pipelines.</li>
+              <li>Designed a copy utility for high-volume data archival and retrieval.</li>
+              <li>Optimised SQL queries across data pipelines to improve execution efficiency.</li>
+            </ul><div class="tag-row"><span>Java</span><span>Scala</span><span>Spark</span><span>GCP</span><span>Python</span><span>Kafka</span></div>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div><div class="timeline-date">JAN 2020 — JUL 2021</div>
+          <div class="timeline-content"><div class="company-line"><h3>NCR Corporation</h3></div><div class="role">Software Engineer I · Hyderabad, India</div>
+            <ul class="experience-bullets">
+              <li>Updated and maintained ATM software for banking clients, supporting fault tolerance and a unified transaction interface across devices.</li>
+              <li>Created a monitoring dashboard to flag incomplete Jira ticket data and improve workflow efficiency.</li>
+            </ul><div class="tag-row"><span>Java</span><span>Python</span><span>HTML</span><span>CSS</span><span>C++</span></div>
+          </div>
+        </article>
       </div>
-      <div id="certifications" class="container"><br><br><br><br><br>
-        <div class="row">
-          <div class="col-md-4 pad2">
-            <br>
-            <img style="background color:rgb(0,0,0); padding-right: 20px;" class="trans" align="center"
-              src="certification.jpg" height="260px" width="260px">
-          </div>
-          <div class="col-md-1"></div>
-          <div class="col-md-7">
-            <div class="box-margin">
-              <h1>Certifications</h1>
-              <ul class="text-justify1">
-                <li>
-                  CodeChef Certified Data Structures and Algorithms Programme (Foundation Level).
-                  <a href="https://www.codechef.com/certificates/public/823468e">Link</a>
-                </li>
-                <li>
-                  Infosys Certified Software Programmer.
-                  Link: <a href="https://www.codechef.com/certificates/public/823468e">Link</a>
-                </li>
-                <li>
-                  HackerRank Problem Solving Skill Certification.
-                  <a href="https://www.hackerrank.com/certificates/93959670190c">Link</a>
-                </li>
-                <li>
-                  HackerRank Java Skill Certification.
-                  <a href="https://www.hackerrank.com/certificates/545e25beb6fb">Link</a>
-                </li>
-                <li>
-                  HackerRank Python Skill Certification.
-                  <a href="https://www.hackerrank.com/certificates/f5937fed8f65">Link</a>
-                </li>
-              </ul>
+      
+    </section>
 
-              <br>
-              <br>
-            </div>
-          </div>
-        </div>
-        <br><br><br><br>
+    <section class="section-wrap education-section" id="education">
+      <div class="section-heading"><div><div class="section-kicker">03 / EDUCATION</div><h2>Academic <span class="muted">foundation.</span></h2></div><p>The milestones that built my foundation in computer science.</p></div>
+      <div class="education-grid">
+        <article class="education-card"><span class="education-level">BACHELOR'S DEGREE</span><h3>B.Tech — Computer Science & Engineering</h3><p>ABES Engineering College, Ghaziabad</p><div class="education-meta"><span>2016 – 2020</span><strong>8.64 GPA</strong></div></article>
+        <article class="education-card"><span class="education-level">CLASS XII</span><h3>Senior Secondary</h3><p>Red Rose Senior Secondary School, Lucknow</p><div class="education-meta"><span>2014 – 2015</span><strong>91.60%</strong></div></article>
+        <article class="education-card"><span class="education-level">CLASS X</span><h3>Secondary School</h3><p>Maharaja Agrasen Public School, Lucknow</p><div class="education-meta"><span>2012 – 2013</span><strong>85.67%</strong></div></article>
       </div>
-      <div class="col-md-1">
+    </section>
+
+    
+
+    <section class="section-wrap skills-section" id="skills">
+      <div class="section-kicker">05 / TOOLKIT</div><h2>Tools for the <span class="muted">job.</span></h2>
+      <p class="section-intro">Technologies and concepts I've worked with across backend development and data engineering.</p>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">01</div><h3>Languages</h3><div class="skill-list"><span>Java</span><span>Python</span><span>Scala</span><span>SQL</span><span>JavaScript</span></div></article>
+        <article class="skill-card"><div class="skill-icon">02</div><h3>Backend & APIs</h3><div class="skill-list"><span>Spring Boot</span><span>REST APIs</span><span>Microservices</span><span>Redis</span></div></article>
+        <article class="skill-card"><div class="skill-icon">03</div><h3>Data & Streaming</h3><div class="skill-list"><span>Apache Spark</span><span>Kafka</span><span>Databricks</span><span>Data Pipelines</span></div></article>
+        <article class="skill-card"><div class="skill-icon">04</div><h3>Cloud & DevOps</h3><div class="skill-list"><span>OCI</span><span>GCP</span><span>Azure</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>Grafana</span><span>Wavefront</span></div></article>
       </div>
-        <div id="contact" class="container">
-          <div class="row">
-            <div class="col-md-7">
-              <div class="box-margin">
-                <h1>Contact Me</h1>
-                <br />
-                <p class="text-justify">Either way, if you want to say just hello or have an idea and want to
-                  collaborate and build some cool stuff, feel free to ping me up or let's grab a cup of coffee at some
-                  cool place.
-                  <br><br>
-                  Email id :<br> adityakumar50505@gmail.com
-                  <br>
-                </p>
-                <br>
-              </div>
-            </div>
-            <div class="col-md-1"></div>
-            <div class="col-md-4 meditate pad3">
-              <br>
-              <br>
-              <img style="padding-right: 43px;" class="trans" align="center" src="cof.png" height="200px" width="350px">
-            </div>
-          </div>
+      <div class="concept-line"><span>ENGINEERING CONCEPTS</span><p>Distributed systems · System design · Databases · Reliability · Scalability · API design</p></div>
+    </section>
+
+    <section class="section-wrap achievements-section" id="achievements">
+      <div class="section-heading"><div><div class="section-kicker">06 / ACHIEVEMENTS</div><h2>Competitive <span class="muted">by nature.</span></h2></div><p>Highlights from my competitive programming journey.</p></div>
+      <div class="achievement-grid">
+        <div class="achievement-card"><span class="achievement-type">CODECHEF · FEB 2019</span><strong>#81</strong><p>Global rank out of 15,521 participants</p></div>
+        <div class="achievement-card"><span class="achievement-type">HACKERRANK</span><strong>#43</strong><p>Global rank out of 1,513 participants</p></div>
+        <div class="achievement-card"><span class="achievement-type">PROBLEM SOLVING</span><strong>750+</strong><p>Problems solved across LeetCode, CodeChef, HackerRank and GFG</p></div>
+        <div class="achievement-card"><span class="achievement-type">HACKEREARTH · MAY CIRCUITS 2020</span><strong>#135</strong><p>Global rank among 20,000+ participants</p></div>
+        <div class="achievement-card"><span class="achievement-type">HACKERRANK · WEEK OF CODE 36</span><strong>BRONZE</strong><p>Bronze medal in the programming contest</p></div>
+      </div>
+      <div class="certifications"><span>CERTIFICATIONS</span>
+        <ul class="certification-list">
+          <li>CodeChef Certified Data Structures & Algorithms Programme — Foundation Level</li>
+          <li>HackerRank Problem Solving — Basic, Intermediate and Advanced</li>
+          <li>HackerRank Python Skill Certification</li>
+          <li>HackerRank Java Skill Certification</li>
+        </ul>
+      </div>
+      <div class="profile-links"><span>CODING PROFILES</span><a href="https://www.codechef.com/users/aditya1050" target="_blank" rel="noreferrer">CodeChef ↗</a><a href="https://www.hackerrank.com/adityakumar50505?hr_r=1" target="_blank" rel="noreferrer">HackerRank ↗</a><a href="https://www.hackerearth.com/@adityakumar50505" target="_blank" rel="noreferrer">HackerEarth ↗</a><a href="https://leetcode.com/aditya1050/" target="_blank" rel="noreferrer">LeetCode ↗</a><a href="https://www.geeksforgeeks.org/user/aditya1050/" target="_blank" rel="noreferrer">GeeksforGeeks ↗</a></div>
+    </section>
+
+    <section class="section-wrap publication-section" id="publication">
+      <div class="publication-card">
+        <div><div class="section-kicker">PUBLICATION</div><h2>Save a Life —<br><span class="muted">Donate Unused Medicines.</span></h2><p>Research paper published in <strong>ICC Journal, Volume 1, Issue 3.</strong></p></div>
+        <a class="button button-primary" href="https://drive.google.com/file/d/1mIiOWYEkv_6hLaNA0-YMVqqWZhb2bOk4/view" target="_blank" rel="noreferrer">Read publication <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section-wrap contact-section" id="contact">
+      <div class="contact-panel"><div class="section-kicker">07 / CONTACT</div><h2>Have an interesting<br><span class="gradient-text">problem to solve?</span></h2><p>I'm always happy to connect with engineers, builders and curious minds.</p><div class="contact-actions">
+          <a class="button button-primary" href="mailto:adityakumar50505@gmail.com">Email me <span>↗</span></a>
+          <a class="button button-quiet" href="https://www.linkedin.com/in/aditya-kumar-960377153" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span>↗</span></a>
+          <a class="button button-quiet" href="https://github.com/aditya1050" target="_blank" rel="noopener noreferrer">View GitHub <span>↗</span></a>
+          <a class="button button-quiet" href="https://drive.google.com/file/d/137KgOW9s0fHl5nzNXCDrYzZXFMtA7gqG/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download resume <span>↓</span></a>
         </div>
-      </div> <br>
-      <br>
-      <br>
-      <br><br><br>
-
-      <a href="https://www.linkedin.com/in/aditya-kumar-960377153"><img src="linkedin.png" width="50px" class="center"
-          style="border-radius: 10px"></a>
-      &nbsp;&nbsp;
-      <a href="https://github.com/aditya1050"><img src="git.png" height="50px" width="50px" class="center"
-          style="border-radius: 10px"></a>
-      &nbsp;&nbsp;
-      <a href="https://www.instagram.com/aditya_kr_sri/?hl=en"><img src="instagramhd.png" height="50px" width="50px"
-          class="center" style="border-radius: 10px"></a>
-      &nbsp;&nbsp;
-      <a href="https://www.facebook.com/profile.php?id=100009119032493"><img src="fb.png" width="50px" class="center"
-          style="border-radius: 10px"></a>
-      <br><br>
-      <p style="color: blanchedalmond;">Made with ❤️ by Aditya</p>
-
-      <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
-        integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
-        crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
-        integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
-        crossorigin="anonymous"></script>
-      <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
-        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
-        crossorigin="anonymous"></script>
+        <div class="contact-bottom"><a href="mailto:adityakumar50505@gmail.com">adityakumar50505@gmail.com</a><a href="tel:+919810817689">+91 98108 17689</a></div></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">A</span><span>aditya<span class="brand-dot">.</span></span></a><span>Designed & built with curiosity.</span><span>© <span id="year"></span> Aditya Kumar</span></footer>
 </body>
-
 </html>
