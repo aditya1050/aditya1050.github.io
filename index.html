@@ -164,56 +164,196 @@
  .experience-section .timeline-content:hover{transform:none}
 }
 
-</style>
-  <script defer>
-const toggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.nav');
-if (toggle && nav) {
-  const closeMenu = () => {
-    nav.classList.remove('open');
-    toggle.setAttribute('aria-expanded', 'false');
-  };
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(open));
-  });
-  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') closeMenu();
-  });
-  document.addEventListener('click', event => {
-    if (!nav.contains(event.target) && !toggle.contains(event.target)) closeMenu();
-  });
-}
-const year = document.querySelector('#year');
-if (year) year.textContent = new Date().getFullYear();
-const revealItems = document.querySelectorAll('.section-wrap > *, .timeline-item, .project-card, .skill-card, .achievement-card');
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12 });
-  revealItems.forEach(el => {
-    el.classList.add('reveal');
-    observer.observe(el);
-  });
-} else {
-  revealItems.forEach(el => el.classList.add('visible'));
+
+/* Mobile Safari and viewport refinements */
+@media (max-width: 680px) {
+  .section-wrap, .footer { width: 94vw; margin-left: auto; margin-right: auto; }
+  .site-header { padding-left: 3vw; padding-right: 3vw; isolation: isolate; }
+  .nav { left: 0; right: 0; width: 100%; padding-left: 5vw; padding-right: 5vw; }
+  .menu-toggle {
+    -webkit-appearance: none; appearance: none; cursor: pointer;
+    touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+    position: relative; z-index: 22;
+  }
+  .nav.open { display: flex; }
+  .hero { width: 94vw; }
+  .contact-panel { width: 100%; }
+  .project-card, .skill-card, .achievement-card, .education-card { min-width: 0; }
 }
 
-  </script>
+
+/* Final iPhone viewport and alignment corrections */
+*, *::before, *::after { box-sizing: border-box; }
+html { width: 100%; max-width: 100%; overflow-x: clip; }
+body { width: 100%; max-width: 100%; min-width: 0; overflow-x: clip; }
+.site-header {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+@media (max-width: 680px) {
+  .site-header {
+    width: 100%;
+    min-height: 78px;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .section-wrap, .hero, .footer {
+    width: calc(100% - 36px);
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .hero-copy, .hero-actions, .hero-meta {
+    min-width: 0;
+    width: 100%;
+  }
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 18px;
+    box-sizing: border-box;
+  }
+}
+
+
+/* Definitive mobile full-width layout */
+html, body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+body {
+  min-width: 0;
+  background: var(--bg);
+}
+.site-header {
+  display: flex;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  left: 0;
+  right: 0;
+}
+main {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+@media (max-width: 680px) {
+  .site-header {
+    width: 100%;
+    max-width: 100%;
+    height: 68px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+  }
+  main > .section-wrap,
+  main > .hero.section-wrap,
+  .section-wrap,
+  .footer {
+    width: calc(100% - 40px);
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+  }
+  .hero {
+    display: block;
+    width: calc(100% - 40px);
+    min-height: 0;
+    padding: 64px 0 72px;
+  }
+  .hero-copy,
+  .hero-lede,
+  .hero-actions,
+  .hero-meta {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .hero h1 {
+    max-width: 100%;
+    overflow-wrap: normal;
+  }
+  .hero-actions .button {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .hero-visual {
+    width: 100%;
+    max-width: 100%;
+    overflow: visible;
+  }
+  .nav {
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+
+/* Force full-bleed mobile header and page surface */
+html, body {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+}
+body, main {
+  background-color: var(--bg);
+  width: 100% !important;
+  max-width: none !important;
+}
+.site-header {
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex: 0 0 100% !important;
+  width: 100vw !important;
+  min-width: 100vw !important;
+  max-width: 100vw !important;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: calc(50% - 50vw) !important;
+  background: rgba(9,13,23,.96) !important;
+}
+@media (max-width: 680px) {
+  .site-header {
+    height: 68px !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .nav {
+    width: 100vw !important;
+    min-width: 100vw !important;
+    max-width: 100vw !important;
+    left: calc(50% - 50vw) !important;
+    right: auto !important;
+  }
+}
+
+</style>
 </head>
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Aditya Kumar home"><span class="brand-mark">A</span><span>aditya<span class="brand-dot">.</span></span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="primary-navigation" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a>
       <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
     </nav>
   </header>
@@ -341,7 +481,7 @@ if ('IntersectionObserver' in window) {
     
 
     <section class="section-wrap skills-section" id="skills">
-      <div class="section-kicker">05 / TOOLKIT</div><h2>Tools for the <span class="muted">job.</span></h2>
+      <div class="section-kicker">04 / TOOLKIT</div><h2>Tools for the <span class="muted">job.</span></h2>
       <p class="section-intro">Technologies and concepts I've worked with across backend development and data engineering.</p>
       <div class="skills-grid">
         <article class="skill-card"><div class="skill-icon">01</div><h3>Languages</h3><div class="skill-list"><span>Java</span><span>Python</span><span>Scala</span><span>SQL</span><span>JavaScript</span></div></article>
@@ -353,7 +493,7 @@ if ('IntersectionObserver' in window) {
     </section>
 
     <section class="section-wrap achievements-section" id="achievements">
-      <div class="section-heading"><div><div class="section-kicker">06 / ACHIEVEMENTS</div><h2>Competitive <span class="muted">by nature.</span></h2></div><p>Highlights from my competitive programming journey.</p></div>
+      <div class="section-heading"><div><div class="section-kicker">05 / ACHIEVEMENTS</div><h2>Competitive <span class="muted">by nature.</span></h2></div><p>Highlights from my competitive programming journey.</p></div>
       <div class="achievement-grid">
         <div class="achievement-card"><span class="achievement-type">CODECHEF · FEB 2019</span><strong>#81</strong><p>Global rank out of 15,521 participants</p></div>
         <div class="achievement-card"><span class="achievement-type">HACKERRANK</span><strong>#43</strong><p>Global rank out of 1,513 participants</p></div>
@@ -374,7 +514,7 @@ if ('IntersectionObserver' in window) {
 
     <section class="section-wrap publication-section" id="publication">
       <div class="publication-card">
-        <div><div class="section-kicker">PUBLICATION</div><h2>Save a Life —<br><span class="muted">Donate Unused Medicines.</span></h2><p>Research paper published in <strong>ICC Journal, Volume 1, Issue 3.</strong></p></div>
+        <div><div class="section-kicker">06 / PUBLICATION</div><h2>Save a Life —<br><span class="muted">Donate Unused Medicines.</span></h2><p>Research paper published in <strong>ICC Journal, Volume 1, Issue 3.</strong></p></div>
         <a class="button button-primary" href="https://drive.google.com/file/d/1mIiOWYEkv_6hLaNA0-YMVqqWZhb2bOk4/view" target="_blank" rel="noreferrer">Read publication <span>↗</span></a>
       </div>
     </section>
@@ -390,5 +530,47 @@ if ('IntersectionObserver' in window) {
     </section>
   </main>
   <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">A</span><span>aditya<span class="brand-dot">.</span></span></a><span>Designed & built with curiosity.</span><span>© <span id="year"></span> Aditya Kumar</span></footer>
+<script>
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
+if (toggle && nav) {
+  const closeMenu = () => {
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  };
+  toggle.addEventListener('click', event => {
+    event.stopPropagation();
+    const open = !nav.classList.contains('open');
+    nav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeMenu();
+  });
+  document.addEventListener('click', event => {
+    if (!nav.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+  });
+}
+const year = document.querySelector('#year');
+if (year) year.textContent = new Date().getFullYear();
+const revealItems = document.querySelectorAll('.section-wrap > *, .timeline-item, .project-card, .skill-card, .achievement-card');
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealItems.forEach(el => {
+    el.classList.add('reveal');
+    observer.observe(el);
+  });
+} else {
+  revealItems.forEach(el => el.classList.add('visible'));
+}
+</script>
 </body>
 </html>
