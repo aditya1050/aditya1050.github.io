@@ -345,6 +345,65 @@ body, main {
   }
 }
 
+
+/* Prevent horizontal page scrolling on mobile (including iOS Safari) */
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden !important;
+  overscroll-behavior-x: none;
+}
+body {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: hidden !important;
+  position: relative;
+}
+main {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+@media (max-width: 680px) {
+  /* Use containing-block width rather than 100vw, which can exceed the
+     visible layout viewport on mobile browsers. */
+  .site-header {
+    position: sticky;
+    left: auto !important;
+    right: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    flex: 0 0 100% !important;
+    overflow: visible;
+  }
+  .nav {
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+  .hero-visual,
+  .visual-orbit,
+  .visual-card,
+  .chip-top,
+  .chip-bottom {
+    max-width: 100%;
+  }
+  .section-wrap,
+  .hero,
+  .footer {
+    min-width: 0;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -401,9 +460,9 @@ body, main {
       <div class="about-grid">
         <div><h2>Engineer by craft.<br><span class="muted">Curious by default.</span></h2></div>
         <div class="about-copy">
-          <p class="large-copy">I work across backend services and data platforms, with a focus on solving engineering problems that require thoughtful design, strong fundamentals and dependable execution.</p>
-          <p>My journey spans Oracle, Groupon, InMobi, Walmart Global Tech and NCR Corporation. Across these teams, I've worked on cloud infrastructure, high-volume notification platforms, data warehouses and financial transaction pipelines.</p>
-          <div class="about-links"><a href="https://github.com/aditya1050" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/aditya-kumar-960377153" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+          <p class="large-copy">I build backend services and distributed data systems, focusing on solving complex engineering problems through thoughtful design, strong fundamentals and dependable execution.</p>
+          <p>My experience includes building products and infrastructure at <strong>Oracle</strong>, <strong>Groupon</strong> and <strong>Walmart Global Tech</strong>, working across cloud infrastructure, distributed systems, high-volume platforms and data engineering.</p>
+          <div class="about-links"><a href="https://www.linkedin.com/in/aditya-kumar-960377153" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
         </div>
       </div>
       <div class="stats-strip">
